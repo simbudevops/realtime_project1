@@ -148,7 +148,7 @@ PY
                         git config user.email "jenkins@example.com"
                         git add helm/raegan/values.yaml
                         git commit -m "chore(gitops): deploy ${IMAGE_TAG} [skip ci]" || true
-                        git push https://${GH_USER}:${GH_TOKEN}@github.com/simbudevops/realtime_project1.git HEAD:${GIT_BRANCH}
+                        git push https://${GH_USER}:${GH_TOKEN}@github.com/simbudevops/real_project1.git HEAD:${GIT_BRANCH}
                     '''
                 }
             }

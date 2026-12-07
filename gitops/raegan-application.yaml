@@ -7,7 +7,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/simbudevops/realtime_project1.git
+    repoURL: https://github.com/simbudevops/real_project1.git
     targetRevision: master
     path: helm/raegan
     helm:
