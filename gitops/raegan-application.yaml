@@ -1,0 +1,27 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: raegan
+  namespace: argocd
+spec:
+  project: default
+
+  source:
+    repoURL: https://github.com/simbudevops/realtime_project1.git
+    targetRevision: master
+    path: helm/raegan
+    helm:
+      releaseName: raegan
+      valueFiles:
+        - values.yaml
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: raegan
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true

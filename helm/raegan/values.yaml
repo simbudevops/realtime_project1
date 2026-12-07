@@ -1,0 +1,20 @@
+replicaCount: 1
+
+image:
+  repository: simbudevops/raegan
+  tag: "latest"
+  pullPolicy: Always
+
+containerPort: 8000
+
+service:
+  type: LoadBalancer
+  port: 80
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
