@@ -1,0 +1,9 @@
+.git
+.gitignore
+backup_before_ai_chat
+backend/.venv
+backend/__pycache__
+backend/*.db
+backend/*.log
+frontend/node_modules
+frontend/dist
